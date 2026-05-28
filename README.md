@@ -10,13 +10,13 @@ Muitas pessoas mantêm seu dinheiro parado na poupança ou caem em "armadilhas" 
 
 Os principais objetivos de estudo com este material são:
 
-- Desmistificar o Mercado Financeiro: Compreender a diferença fundamental entre Renda Fixa (segurança e previsibilidade) e Renda Variável (maior risco e maior potencial de retorno);
+- **Desmistificar o Mercado Financeiro:** Compreender a diferença fundamental entre Renda Fixa (segurança e previsibilidade) e Renda Variável (maior risco e maior potencial de retorno);
 
-- Construção de Base Sólida: Aprender a montar uma Reserva de Emergência utilizando critérios de alta liquidez e segurança;
+- **Construção de Base Sólida:** Aprender a montar uma Reserva de Emergência utilizando critérios de alta liquidez e segurança;
 
-- Planejamento de Curto e Longo Prazo: Entender o poder dos juros compostos ao longo do tempo e como alinhar os prazos dos investimentos com os objetivos de vida;
+- **Planejamento de Curto e Longo Prazo:** Entender o poder dos juros compostos ao longo do tempo e como alinhar os prazos dos investimentos com os objetivos de vida;
 
-- Segurança e Análise de Risco: Conhecer mecanismos de proteção, como o FGC (Fundo Garantidor de Créditos), e identificar o seu perfil de investidor (Conservador, Moderado ou Arrojado).
+- **Segurança e Análise de Risco:** Conhecer mecanismos de proteção, como o FGC (Fundo Garantidor de Créditos), e identificar o seu perfil de investidor (Conservador, Moderado ou Arrojado).
 
 --------------------------------------------------------------------------------
 ## 🗂️ Curadoria de Fontes
@@ -36,11 +36,11 @@ As seguintes fontes foram selecionadas e processadas no NotebookLM:
 
 **▶️ Aulas e Guias em Vídeo (YouTube):**
 
-* 🧢 **AULA COMPLETA para INICIANTES que NÃO SABEM POR ONDE COMEÇAR a INVESTIR:** Do canal *Primo Pobre*, este vídeo traça um panorama acessível sobre a diferença estrutural entre Renda Fixa e Renda Variável, a importância de alinhar prazos aos objetivos e como funciona a proteção do FGC (Fundo Garantidor de Créditos).
+* 🧢 **["AULA COMPLETA para INICIANTES que NÃO SABEM POR ONDE COMEÇAR a INVESTIR"](https://www.youtube.com/watch?v=Q6x0xnI0uCg):** Do canal *Primo Pobre*, este vídeo traça um panorama acessível sobre a diferença estrutural entre Renda Fixa e Renda Variável, a importância de alinhar prazos aos objetivos e como funciona a proteção do FGC (Fundo Garantidor de Créditos).
   
-* 🐊 **NOVO GUIA BÁSICO pra começar a investir com POUCO DINHEIRO! Saiba tudo em 10 minutos:** Do canal *Me Poupe!*, esta aula desmistifica o que não é investimento (como consórcios e títulos de capitalização) e explica na prática a matemática dos juros compostos, ilustrada pelo efeito de crescimento exponencial conhecido como a "boca de jacaré".
+* 🐊 **["NOVO GUIA BÁSICO pra começar a investir com POUCO DINHEIRO! Saiba tudo em 10 minutos"](https://www.youtube.com/watch?v=JtDrb2BPBf4):** Do canal *Me Poupe!*, esta aula desmistifica o que não é investimento (como consórcios e títulos de capitalização) e explica na prática a matemática dos juros compostos, ilustrada pelo efeito de crescimento exponencial conhecido como a "boca de jacaré".
   
-* 🚀 **TOP 6 INVESTIMENTOS DE 2026! para iniciantes:** Também do canal *Me Poupe!*, este guia lista as tendências e estratégias práticas para o futuro próximo, abordando na prática o Tesouro Educa+, Tesouro Renda+, CDBs pré-fixados e o funcionamento básico dos Fundos Imobiliários (FIIs).
+* 🚀 **["TOP 6 INVESTIMENTOS DE 2026! para iniciantes"](https://www.youtube.com/watch?v=vknO2aLRhto):** Também do canal *Me Poupe!*, este guia lista as tendências e estratégias práticas para o futuro próximo, abordando na prática o Tesouro Educa+, Tesouro Renda+, CDBs pré-fixados e o funcionamento básico dos Fundos Imobiliários (FIIs).
 
 --------------------------------------------------------------------------------
 ## 🛠️ Engenharia de Prompts e Cicatrizes
