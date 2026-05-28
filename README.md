@@ -186,7 +186,7 @@ Abaixo estão as sugestões de prompts iniciais utilizadas para extrair o melhor
 - **Liquidez Diária (D+0 / D+1):** A velocidade com que você consegue transformar o seu investimento em dinheiro na conta. D+0 significa resgate no mesmo dia; D+1 significa no próximo dia útil.
 
 
-  
+
 ###  🔄 Prompts Reutilizáveis para Futuras Revisões
 
 - *🧠 "Gere um quiz de 5 perguntas de múltipla escolha com gabarito comentado sobre os conceitos de Liquidez, Renda Fixa e FGC, utilizando o material de estudo."*
